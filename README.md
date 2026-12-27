@@ -8,11 +8,17 @@ Seven songs of naming-only intercession for the underground and beleaguered remn
 
 # Track Info:
 Song 01 — Authentic and Beleaguered
+
 Song 02 — Beleaguered and Courageous
+
 Song 03 — The Year of Jubilee
+
 Song 04 — Quagmire and Tenacious
+
 Song 05 — Quiet and Tenacious
+
 Song 06 — Tenacious and Enduring
+
 Song 07 — Vigilant and Beleaguered
 
 # Published
